@@ -2,10 +2,10 @@
 
 * [トップページ](README.md)
 
-## ⚠️ 重要なお知らせ
+## お知らせ
 
-* [🆕 大型アップデート「Ashlands」まとめ](ashlands.md)
-* [トラブルシューティング（SSD書込み問題）](troubleshooting.md)
+* [大型アップデート「Ashlands」まとめ](ashlands.md)
+* [トラブルシューティング（SSD・クラッシュ）](troubleshooting.md)
 
 ## 基本情報
 
@@ -97,7 +97,7 @@
   * [一般エネミー](enemies/common-enemies.md)
   * [ボス攻略](enemies/bosses.md)
 
-## 📖 コラム
+## コラム
 
 * [コラム](column/README.md)
   * [トルトゥーガでは何も買えない](column/tortuga-buyer.md)

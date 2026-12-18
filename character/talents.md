@@ -10,12 +10,12 @@
 
 レベルアップするとタレントポイントを獲得し、4つのタレントツリーに投資してキャラクターを強化します。
 
-- **所持可能ポイント上限 = キャラクターレベル − 1**
-- 各タレントは**最大3ランク**まで強化可能（強化するごとに効果が増加）
-- 上位 Tier の解放には**下位 Tier への投資が必要**
-- **経験値の主な入手源はクエスト完了とPOI発見**。雑魚狩りでは伸びにくい
+- 所持可能ポイント上限 = キャラクターレベル − 1
+- 各タレントは最大3ランクまで強化可能（強化するごとに効果が増加）
+- 上位 Tier の解放には下位 Tier への投資が必要
+- 経験値の主な入手源はクエスト完了とPOI発見。雑魚狩りでは伸びにくい
 
-4系統: **Fencer**（片手近接）/ **Crusher**（両手重武器）/ **Marksman**（遠距離）/ **Toughguy**（防御・生存）
+4系統: **Fencer**（片手近接）/ Crusher（両手重武器）/ Marksman（遠距離）/ Toughguy（防御・生存）
 
 Co-op 4人プレイでは1人ずつ異なる系統を担当することで役割分担が完成する。
 
@@ -47,16 +47,16 @@ Co-op 4人プレイでは1人ずつ異なる系統を担当することで役割
 
 | Tier | タレント名 | 効果 |
 |------|-----------|------|
-| **Tier 0** | **Deep Cuts** | 斬撃ダメージ+3% |
-| **Tier 0** | **Agile** | ダッシュ・ジャンプのスタミナ消費-15%。**序盤推奨** |
-| **Tier 0** | **Surgical Cuts** | 片手近接クリティカル率+3% |
-| Tier 1（3pt要） | **Quick Strikes** | 片手武器ダメージ+4% |
-| Tier 1 | **Perfect Counter** | パーフェクトブロック後12秒間クリティカル率+5% |
-| Tier 1 | **Duelist** | 10m以内に敵が1体のみの時ダメージ+6% |
-| Tier 2（6pt要） | **Disciplined Fencer** ★ | パーフェクトブロックでパッシブリロード進行+15%回復 |
-| Tier 2 | **Evasive Fencer**（回避の妙手） ★ | パーフェクトダッシュでパッシブリロード進行+25%回復（★いずれか選択） |
-| Tier 2 | **Executioner's Grace** | キル後20秒間、毎ティックHP+10回復 |
-| Tier 2 | **Deadly Finale** | 連続ヒットごとにダメージ+3%、5ヒットでキャップ |
+| Tier 0 | Deep Cuts | 斬撃ダメージ+3% |
+| Tier 0 | Agile | ダッシュ・ジャンプのスタミナ消費-15%。序盤推奨 |
+| Tier 0 | Surgical Cuts | 片手近接クリティカル率+3% |
+| Tier 1（3pt要） | Quick Strikes | 片手武器ダメージ+4% |
+| Tier 1 | Perfect Counter | パーフェクトブロック後12秒間クリティカル率+5% |
+| Tier 1 | Duelist | 10m以内に敵が1体のみの時ダメージ+6% |
+| Tier 2（6pt要） | Disciplined Fencer ★ | パーフェクトブロックでパッシブリロード進行+15%回復 |
+| Tier 2 | Evasive Fencer（回避の妙手） ★ | パーフェクトダッシュでパッシブリロード進行+25%回復（★いずれか選択） |
+| Tier 2 | Executioner's Grace | キル後20秒間、毎ティックHP+10回復 |
+| Tier 2 | Deadly Finale | 連続ヒットごとにダメージ+3%、5ヒットでキャップ |
 
 ★ Disciplined / Evasive Fencer は**どちらか一方を選択**するノード。
 
@@ -70,14 +70,14 @@ Co-op 4人プレイでは1人ずつ異なる系統を担当することで役割
 
 | Tier | タレント名 | 効果 |
 |------|-----------|------|
-| **Tier 0** | **Bonecrusher** | 猛撃ダメージ+3% |
-| **Tier 0** | **Retribution** | 攻撃による一時HP→実HPへの変換効率+40% |
-| Tier 1（3pt要） | **Massive** | 両手武器ダメージ+5% |
-| Tier 1 | **Perfected Form** | 両手武器攻撃のスタミナ消費-10% |
-| Tier 1 | **Executioner's Aim** | 両手近接クリティカル率+4% |
-| Tier 2（6pt要） | **Berserk** | HP15%失うごとにダメージ+3%スタック |
-| Tier 2 | **Dominating Presence** | 8m以内で敵死亡時60秒間近接ダメージ+6% |
-| Tier 2 | **Momentum** | 2体以上同時ヒットでダメージ+5%、最大3スタック |
+| Tier 0 | Bonecrusher | 猛撃ダメージ+3% |
+| Tier 0 | Retribution | 攻撃による一時HP→実HPへの変換効率+40% |
+| Tier 1（3pt要） | Massive | 両手武器ダメージ+5% |
+| Tier 1 | Perfected Form | 両手武器攻撃のスタミナ消費-10% |
+| Tier 1 | Executioner's Aim | 両手近接クリティカル率+4% |
+| Tier 2（6pt要） | Berserk | HP15%失うごとにダメージ+3%スタック |
+| Tier 2 | Dominating Presence | 8m以内で敵死亡時60秒間近接ダメージ+6% |
+| Tier 2 | Momentum | 2体以上同時ヒットでダメージ+5%、最大3スタック |
 
 ---
 
@@ -87,17 +87,17 @@ Co-op 4人プレイでは1人ずつ異なる系統を担当することで役割
 
 | Tier | タレント名 | 効果 |
 |------|-----------|------|
-| **Tier 0** | **Planning Ahead** | パッシブリロード速度+5% |
-| **Tier 0** | **Deep Impact** | 刺突ダメージ+3% |
-| **Tier 0** | **Bull's Eye** | クリティカル部位ヒット時ダメージ+5% |
-| Tier 1（3pt要） | **Firearm Training** | 遠距離ダメージ+5% |
-| Tier 1 | **Quick Hand** | アクティブリロード速度+10% |
-| Tier 2（3pt要） | **Muzzle Reach** ★ | 10m以内でダメージ+4%（ラッパ銃向き） |
-| Tier 2 | **Extended Reach** ★ | 10mごとにダメージ+1%（マスケット向き）（★いずれか選択） |
-| Tier 3（6pt要） | **Bulletstorm** | ミスなし連続ヒットでダメージ+5%スタック |
-| Tier 3 | **Sniper's Focus** | エイム中2秒ごとにダメージ+3%、最大4スタック |
-| Tier 3 | **Deadly Hunter** | 敵キル時15%の確率で即座にリロード |
-| Tier 3 | **Overpenetration** | 弾丸が敵を貫通（貫通後ダメージ-50%） |
+| Tier 0 | Planning Ahead | パッシブリロード速度+5% |
+| Tier 0 | Deep Impact | 刺突ダメージ+3% |
+| Tier 0 | Bull's Eye | クリティカル部位ヒット時ダメージ+5% |
+| Tier 1（3pt要） | Firearm Training | 遠距離ダメージ+5% |
+| Tier 1 | Quick Hand | アクティブリロード速度+10% |
+| Tier 2（3pt要） | Muzzle Reach ★ | 10m以内でダメージ+4%（ラッパ銃向き） |
+| Tier 2 | Extended Reach ★ | 10mごとにダメージ+1%（マスケット向き）（★いずれか選択） |
+| Tier 3（6pt要） | Bulletstorm | ミスなし連続ヒットでダメージ+5%スタック |
+| Tier 3 | Sniper's Focus | エイム中2秒ごとにダメージ+3%、最大4スタック |
+| Tier 3 | Deadly Hunter | 敵キル時15%の確率で即座にリロード |
+| Tier 3 | Overpenetration | 弾丸が敵を貫通（貫通後ダメージ-50%） |
 
 ★ Muzzle Reach / Extended Reach は**どちらか一方を選択**するノード。ラッパ銃ならMuzzle、マスケットならExtendedを選ぶ。
 
@@ -109,14 +109,14 @@ Co-op 4人プレイでは1人ずつ異なる系統を担当することで役割
 
 | Tier | タレント名 | 効果 |
 |------|-----------|------|
-| **Tier 0** | **You Will Answer for This** | 被ダメージ時の一時HP獲得量+25% |
-| **Tier 0** | **Marathon Runner** | **最大スタミナ +20/+35/+50（Rank 1/2/3）。全ビルド最優先** |
-| **Tier 0** | **Stitches and Rum** | 回復アイテムの回復効果+10% |
-| Tier 1（3pt要） | **Just a Flesh Wound** | 近接ダメージ耐性 +6%/+9%/+12%（Rank 1/2/3） |
-| Tier 1 | **Flawless Defence** | ブロックの体幹消費-15% |
-| Tier 1 | **Outnumbered** | 近くに敵2体以上の時近接ダメージ+4% |
-| Tier 2（6pt要） | **Too Angry to Die** | 致死ダメージ時にHP30%即時回復（クールダウン16分） |
-| Tier 2 | **Stout Frame** | 最大HP +120/+180/+240（Rank 1/2/3） |
+| Tier 0 | You Will Answer for This | 被ダメージ時の一時HP獲得量+25% |
+| Tier 0 | Marathon Runner | 最大スタミナ +20/+35/+50（Rank 1/2/3）。全ビルド最優先 |
+| Tier 0 | Stitches and Rum | 回復アイテムの回復効果+10% |
+| Tier 1（3pt要） | Just a Flesh Wound | 近接ダメージ耐性 +6%/+9%/+12%（Rank 1/2/3） |
+| Tier 1 | Flawless Defence | ブロックの体幹消費-15% |
+| Tier 1 | Outnumbered | 近くに敵2体以上の時近接ダメージ+4% |
+| Tier 2（6pt要） | Too Angry to Die | 致死ダメージ時にHP30%即時回復（クールダウン16分） |
+| Tier 2 | Stout Frame | 最大HP +120/+180/+240（Rank 1/2/3） |
 
 ---
 
@@ -124,7 +124,7 @@ Co-op 4人プレイでは1人ずつ異なる系統を担当することで役割
 
 | ビルド | 最初に取るべきタレント |
 |--------|-------------------|
-| どのビルドでも共通 | **Marathon Runner** → **Agile** |
+| どのビルドでも共通 | Marathon Runner → Agile |
 | 片手近接（Fencer） | Marathon Runner → Agile → Deep Cuts |
 | 両手重武器（Crusher） | Marathon Runner → Bonecrusher → Retribution |
 | 遠距離（Marksman） | Marathon Runner → Planning Ahead → Bull's Eye |
