@@ -6,22 +6,34 @@
 
 ---
 
-## ⚠️ 【重要】SSD 寿命に関わる既知の不具合
+## 🆕 大型アップデート「Ashlands（灰の地）」は今冬配信予定
 
-Windrose は現在、**通常プレイ中に SSD へ毎時 20〜60GB の異常な書き込みを発生させる不具合**があります（実セーブデータは約 30MB のみ）。開発者は問題を公式に認知しており次回パッチでの修正を予告していますが、**修正までは SSD の保証 TBW を急速に消費する状態**です。
+新バイオーム「灰の地」、新しい敵、敵船の戦闘ロール、船のカスタマイズ刷新、防具の重ね着・染色などが予告されています。具体的な配信日と価格は未発表です（2026年12月18日時点）。
 
-→ **詳細・回避策（Junction Link 手順）は [トラブルシューティング](troubleshooting.md) を参照してください**
+<figure class="official-img">
+<img src="https://clan.fastly.steamstatic.com/images/45546879/f2aeea4e4227dc9c24595bd1c701f37596b8238b.png" alt="沿岸の同胞のガレオン船" loading="lazy">
+<figcaption>Ashlands に向けて開発中の「沿岸の同胞」仕様のガレオン船<br>画像出典: <a href="https://store.steampowered.com/news/app/3041230/view/697648355380035984">Windrose 公式 Steam ニュース「Ashlands Development Sneak Peek + 10% Off!」</a>（2026-08-28）© GLHF Meridian One Interactive Ltd. / Kraken Express</figcaption>
+</figure>
 
-> 本警告は修正パッチ配信を確認次第削除します。
+→ **発表済みの情報は [大型アップデート「Ashlands」まとめ](ashlands.md) にまとめています**
+
+---
+
+## ℹ️ SSD への過剰書き込み問題（パッチで改善済み）
+
+Early Access 開始直後は、**通常プレイ中に SSD へ毎時 20〜60GB の書き込みが発生する不具合**が報告されていました。その後の公式パッチ **0.10.0.4（2026-04-30）と 0.10.0.6（2026-05-18 頃）**で「ゲームプレイ中のディスク使用量の削減」「ディスク書き込みの最適化」が行われ、Steam コミュニティでも「書き込みが大きく減った」との報告が出ています。
+
+ただし開発元は「完全に解消した」とは発表しておらず、修正後の書き込み量を公式に示した数値もありません（2026年12月18日時点）。気になる人向けの確認方法と回避策は [トラブルシューティング](troubleshooting.md) を参照してください。
 
 ---
 
 ## ゲーム基本情報
 
 - タイトル: Windrose（ウィンドローズ）
-- 開発・販売: Windrose Crew / Pocketpair Publishing（日本）
+- 開発・販売: Kraken Express（旧 Windrose Crew）/ Pocketpair Publishing（日本）
 - ジャンル: オープンワールドサバイバルクラフト + ソウルライク戦闘
-- プラットフォーム: PC (Steam)
+- プラットフォーム: PC（Steam / Epic Games Store / Stove）
+- 最新バージョン: 0.10.0.9（2026年8月25日）
 - Early Access開始: 2026年4月14日
 - マルチプレイ: オンライン最大8人（4人以下推奨）/ ホスト型セッション
 
@@ -30,6 +42,7 @@ Windrose は現在、**通常プレイ中に SSD へ毎時 20〜60GB の異常�
 ## ページ一覧
 
 ### 基本情報
+- [🆕 大型アップデート「Ashlands」まとめ](ashlands.md)
 - [ゲーム概要](game-overview.md)
 - [よくある質問（FAQ）](faq.md)
 - [初心者Tips](tips.md)
