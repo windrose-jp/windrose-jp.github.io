@@ -4,6 +4,7 @@
 
 ## ⚠️ 重要なお知らせ
 
+* [🆕 大型アップデート「Ashlands」まとめ](ashlands.md)
 * [トラブルシューティング（SSD書込み問題）](troubleshooting.md)
 
 ## 基本情報

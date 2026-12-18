@@ -11,6 +11,7 @@
 | Steam ニュース RSS | https://store.steampowered.com/feeds/news/app/3041230/ | 自動取得用 |
 | SteamDB | https://steamdb.info/app/3041230/ | パッチ履歴・ビルド情報 |
 | Pocketpair Publishing 公式 | https://www.pocketpair.jp/publishing/windrose/ | 国内パブリッシャー公式 |
+| Pocketpair ゲームニュース | https://www.pocketpair.jp/en/game-news/windrose-major-update-ashlands-coming-this-winter/ | Ashlands「今冬配信予定」の公式発表 |
 
 ## コミュニティ情報源
 

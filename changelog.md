@@ -3,6 +3,12 @@
 ## 全更新履歴
 
 <!-- FULL_CHANGELOG_START -->
+## 2026-12-18
+
+- [攻略] **ashlands.md を新設：大型アップデート「Ashlands（灰の地）」の発表済み情報をまとめた**：「今冬配信予定」（2026-10-09 発表）、価格・配信日は未発表であること、新しい敵（イギリス兵・再生するスケルトン・重装スケルトン）、全海域の敵船に追加される戦闘ロール5種、派閥別の船の廃止と船のカスタマイズ刷新（資源は全額返還）、重ね着・染色・マネキン、UI 刷新・派閥画面・舟歌10曲、建築パーツの追加、配信前の準備と未確認事項。出典は Steam ニュースの開発ブログ連載「Voyage to Ashlands」、Pocketpair の公式発表と日本語プレスリリース
+- [攻略] **patch-notes.md に Patch 0.10.0.7（6/25）・0.10.0.8（7/8）・0.10.0.9（8/25）を追記**し、「今後の予定」を Ashlands の最新情報に更新。4月時点の「少なくとも6ヶ月」の記述は「今冬配信予定」の発表へつないだ
+- [攻略] **トップページ・目次・FAQ・バイオーム・トラブルシューティングを更新**：トップに Ashlands の案内と最新バージョン（0.10.0.9）を追加、開発元表記を Kraken Express に統一、対応ストアに Epic Games Store / Stove を追記、FAQ に「Ashlands はいつ？有料DLC？」を追加、Tortuga ファストトラベル問題の公式対応状況の日付を更新
+
 ## 2026-06-02
 
 - [訂正] **faq.md の「Wipe（データリセット）はある？」を訂正**：「未アナウンス」と記載していたが、Kraken Express プロデューサー Yar_master（Phil Molodkovets）が 2026-04-28 に「NO WIPES are planned! We do our best on tech side to allow all the future updates to keep your progress intact all the way to 1.0 release.」と公式コメント（Discord 原文を Steam Community 公式アナウンススレッドに転載）。Ashlands を含む 1.0 までの全アップデートでキャラ・ワールド進捗を維持する方針を明示。開発側の「不測の事態は起こり得る」前置きも併記。出典は Steam Community 公式回答スレッドおよび PC Gamer 報道

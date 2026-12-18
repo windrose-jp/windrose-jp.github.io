@@ -77,7 +77,7 @@ Doctor Galen に **Healing Herbs を渡す**と薬を調合してくれる。定
 ## よくある勘違い
 
 ### 風向きは船速に影響する？
-**影響しない**（2026-04 時点）。見た目の演出のみ。詳細は[天候・時間帯](exploration/weather.md)。
+**影響しない**（2026-04 時点）。見た目の演出のみ。詳細は[天候・時間帯](exploration/weather.md)。開発元は「風が航行に影響する仕組み」を Ashlands 以降に向けて検討中と表明している（2026-07 開発ブログ。実装は未確定）。
 
 ### 敵を倒すと経験値が入る？
 **入らない**。XP 源は**クエスト完了**と **POI（ポイント・オブ・インタレスト）の全チェスト解放**のみ。雑魚狩りレベリングは非効率。
@@ -124,6 +124,9 @@ Doctor Galen に **Healing Herbs を渡す**と薬を調合してくれる。定
 
 ### 木を倒したら拠点の建造物が壊れた
 **倒れる木は建築物にダメージを与える仕様**。拠点周辺で伐採するときは倒れる方向に注意。
+
+### 次の大型アップデート（Ashlands）はいつ？ 有料DLC？
+**「今冬（2026年冬）配信予定」**と2026年10月に公式発表済み。具体的な配信日と、無料か有料かは2026年12月18日時点で**未発表**。公式は「DLC」ではなく「大型アップデート」と呼んでいる。予告されている内容は [大型アップデート「Ashlands」まとめ](ashlands.md) を参照。
 
 ### Wipe（データリセット）はある？
 **Early Access から 1.0 リリースまで wipe（進捗リセット）は予定されていない**と Kraken Express プロデューサー Yar_master が公式コメント（2026-04-28、Discord 原文を Steam Community に転載）で明言している。「NO WIPES are planned! We do our best on tech side to allow all the future updates to keep your progress intact all the way to 1.0 release.」が原文。次の大型アップデート Ashlands 適用時もキャラ・ワールド進捗は引き継がれる方針。
