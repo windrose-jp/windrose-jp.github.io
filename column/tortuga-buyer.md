@@ -6,13 +6,7 @@ Windrose の序盤、プレイヤーは何度も「トルトゥーガ（Tortuga�
 
 > 「ようやくここで素材を売って装備を整えられる」
 
-そして数十分後、こう書き込みに来る。
-
-<!-- TODO(管理人): 下の英語の書き込みは典型例として書かれたもので、元の投稿が確認できていない。実在の投稿なら URL を添える。なければ「〜という質問がよく出る」と地の文に直すのが無難 -->
-> "I've spent 2 hours in Tortuga and can't find any buyer. Is the game broken?"
-> （トルトゥーガで2時間うろついたけど Buyer が見つからない。バグ？）
-
-これは Reddit と Steam Discussions で**ローンチ初週から最頻出の質問**だった。
+ところが、町を歩き回っても Buyer が見つからない。「トルトゥーガで売り場が見つからない、バグ？」という質問は、Reddit と Steam Discussions で**ローンチ初週から最頻出の質問**だった。
 
 ## 結論から言うと仕様
 
@@ -41,11 +35,7 @@ Windrose の序盤、プレイヤーは何度も「トルトゥーガ（Tortuga�
 
 ## 「トルトゥーガで売れない」はバグではなく仕様
 
-<!-- TODO(管理人): 下の PC Gamer の一文は、元の記事を確認できなかった。原文 URL を添えるか、確認できなければ引用をやめて要旨だけにするのがおすすめ -->
-
-PC Gamer のトルトゥーガガイド記事は明確にこの誤解を指摘している：
-
-> "Tortuga itself is a hub — you don't actually buy or sell here. Look for the green-bordered outposts on the world map."
+PC Gamer の記事（2026年4月17日）も、見出しからして「People of Tortuga の Buyer が見つからないのは、トルトゥーガにいないから」で、Buyer は別の島にいると書いている。
 
 「トルトゥーガで売り場を探すな」は今や英語コミュニティの**初心者教育の定型文**になりつつある。
 
