@@ -46,7 +46,7 @@
 **バグ修正:**
 - 砲弾で**帆にダメージが入らなくなっていた**不具合を修正（再び帆を損傷できる）
 
-> 情報源: [patchbot.io Patch Notes, version: 0.10.0.7](https://patchbot.io/games/windrose/articles/634-patch-notes-version-01007)
+> 情報源: [Steam コミュニティ「Patch Notes 0.10.0.7」（公式告知の転載）](https://steamcommunity.com/app/3041230/discussions/0/563660559683291806/) / [patchbot.io](https://patchbot.io/games/windrose/articles/634-patch-notes-version-01007)
 
 ---
 
@@ -258,7 +258,7 @@ Windrose Early Access 初回リリース。リリース日に合わせてスタ�
 
 2026年10月8日の The Triple-i Initiative で、**Ashlands が「今冬」配信予定**と発表されました（具体的な日付・価格は2026年12月18日時点で未発表）。10月からは開発ブログ「Voyage to Ashlands」が連載され、次の内容が予告されています。
 
-- 新バイオーム「灰の地」、新しい敵（イギリス兵・再生するスケルトン・防具をはぎ取れる重装スケルトン）、新ボス、ストーリー拡張
+- 新バイオーム「灰の地」、新しい敵（イギリス兵・再生するスケルトン・防具をはぎ取れる重装スケルトン）、ストーリーの追加
 - 全海域の**敵船に戦闘ロール**（遠距離砲撃・体当たり・援軍要請など5種）
 - **船のカスタマイズ刷新**（派閥別の船を廃止しクラス単位で自由に組み合わせ、船倉に作業台・たき火を設置）。解体した船の資源は全額返還
 - 防具の**重ね着（トランスモグ）・染色・マネキン**
