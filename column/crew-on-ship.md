@@ -1,11 +1,12 @@
 # Crew（乗組員）は航海に同行しない
 
-## 海賊ゲームで「乗組員」という単語を見たら、誰だってこう思う
+## 「乗組員」と聞けば船に乗せたくなる
 
 Windrose は海賊サバイバルゲームだ。船を造り、海を渡り、嵐と砲撃を抜け、孤島の宝を奪う。プレイヤーは派閥の拠点で **「Crew Member」** という単語に出会う。500 Piastre を払えば雇用できる。
 
-そう、雇用してから気づくのだ。
+ところが、雇ってから気づく。
 
+<!-- TODO(管理人): 下の英語の書き込みは典型例として書かれたもので、元の投稿が確認できていない。実在の投稿なら URL を添える。なければ「〜という質問がよく出る」と地の文に直すのが無難 -->
 > "Wait... where do they go? They're not on my ship?"
 > （あれ、雇った人どこ？船に乗ってない…？）
 
@@ -21,19 +22,19 @@ Reddit には**「Crew が船に乗らないんだけどバグ？」スレッド
 
 | Crew Member | 役割 |
 |-------------|------|
-| **Black Axel** | 拠点の調理ステーションで料理産出 +30% |
-| **Rosalinda Mercer** | 錬金ステーションで Clay Bottle 倍化、Elixir 産出 +30% |
-| **Jasper Crowe** | 解体台で素材返却 +30% |
-| **Mortar Joe** | 火薬ステーションで Gunpowder 産出 +50% |
-| **Doctor Galen** | 拠点に常駐して毎時 Minor Healing Potion を1本配布 |
-| **John Doe** | Research（研究）機能を提供 |
-| **Farming Contractor** | 8時間オフライン放置で農業ファーミング |
+| Black Axel | 拠点の調理ステーションで料理産出 +30% |
+| Rosalinda Mercer | 錬金ステーションで Clay Bottle 倍化、Elixir 産出 +30% |
+| Jasper Crowe | 解体台で素材返却 +30% |
+| Mortar Joe | 火薬ステーションで Gunpowder 産出 +50% |
+| Doctor Galen | 拠点に常駐して毎時 Minor Healing Potion を1本配布 |
+| John Doe | Research（研究）機能を提供 |
+| Farming Contractor | 8時間オフライン放置で農業ファーミング |
 
 全員、**拠点ベンチに張り付いて生産効率を上げる工房ワーカー**。船には1ミリも近づかない。
 
 ## なぜこんな設計になったのか
 
-Windrose の戦闘・航海は完全に**プレイヤー1人（またはCo-opの数人）で完結する**設計になっている。船の操舵、砲撃、帆操作、乗船戦闘 — すべてプレイヤー操作前提で、AI クルーが必要な余地が無い。
+Windrose の戦闘・航海は完全に**プレイヤー1人（またはCo-opの数人）で完結する**設計になっている。船の操舵も砲撃も帆の操作も乗船戦闘も、全部プレイヤーが自分で操作する前提で、AI クルーが入り込む余地がない。
 
 代わりに、サバイバル要素（拠点運営・素材生産・装備強化）の部分で「人手」が必要になる。Crew はそこに割り当てられた。
 
@@ -49,10 +50,10 @@ Crew を雇用したらそれで効果が出るかというと、出ない。
 
 更に：
 
-- **Settle のみ使う**：Evict（退去）コマンドは NPC が消失するバグ報告が多数。使わない方が安全
-- **John Doe（Research 提供）は Needle in a Haystack クエスト後に Settle 必須**：これを忘れると研究機能が永続ロックされる
+- Settle のみ使う：Evict（退去）コマンドは NPC が消失するバグ報告が多数。使わない方が安全
+- John Doe（Research 提供）は Needle in a Haystack クエスト後に Settle 必須：これを忘れると研究機能が永続ロックされる
 
-## まとめ：Crew は「船員」ではなく「工房職人」
+## Crew は「船員」ではなく「工房職人」
 
 Windrose を始めた日本人プレイヤーが「Crew = 船員」と期待して肩透かしを食らわないよう、改めて：
 
@@ -67,9 +68,9 @@ Windrose を始めた日本人プレイヤーが「Crew = 船員」と期待し�
 
 ## 関連ページ
 
-- [勢力・名声](../factions.md) — Crew Member 一覧と雇用費
-- [取り逃し注意集](../missable.md) — John Doe の Settle 必須警告
-- [マルチプレイ](../multiplayer.md) — Co-op で実プレイヤーを集める
+- [勢力・名声](../factions.md)：Crew Member 一覧と雇用費
+- [取り逃し注意集](../missable.md)：John Doe の Settle 必須警告
+- [マルチプレイ](../multiplayer.md)：Co-op で実プレイヤーを集める
 
 ## 情報源
 

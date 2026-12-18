@@ -20,7 +20,7 @@
 |--------|----------|----------|
 | 木材（Wood / Pinewood Logs） | 木を斧で伐採 | 建築・クラフト全般・船修理 |
 | Pinewood Plank（松の木材板） | Carpenter's Bench で加工 | 上位クラフト・Sloop建造（×30） |
-| Ironwood（鉄木） | **Jungle型の島** で伐採 | 高級建築・船素材 |
+| Ironwood（鉄木） | Jungle型の島 で伐採 | 高級建築・船素材 |
 | Charcoal（木炭） | 炭焼き窯（Charcoal Kiln）で木材から製造 | 製錬炉の燃料・クラフト素材 |
 
 ### 序盤の採取目標
@@ -54,7 +54,7 @@
 | 素材名 | 入手方法 | 主な用途 |
 |--------|----------|----------|
 | 石（Stone） | 岩をつるはしで採掘 | 建築・クラフト全般 |
-| Clay（粘土） | **Coastal Jungleの浜辺** で採掘 | Alchemy素材 / Clay Bottle / Clay Pot |
+| Clay（粘土） | Coastal Jungleの浜辺 で採掘 | Alchemy素材 / Clay Bottle / Clay Pot |
 | Ash（灰） | Charcoal Kiln副産物 | クラフト素材 |
 
 ### Clayの重要性
@@ -82,18 +82,18 @@ Cursed Swamps 到達後に解放される上位加工素材。
 
 | 素材名 | 素材 | 主な用途 |
 |--------|------|----------|
-| **Tarred Planks**（タール板材） | Pinewood Plank + Tar | 上位船・拠点建材 |
-| **Tarred Fabric**（タール布） | Canvas Cloth + Tar | 上位船帆・防水建材 |
+| Tarred Planks（タール板材） | Pinewood Plank + Tar | 上位船・拠点建材 |
+| Tarred Fabric（タール布） | Canvas Cloth + Tar | 上位船帆・防水建材 |
 
 ---
 
 ## 採取の優先度（序盤）
 
-1. **Wood** — Stone Axeで開始、最優先で貯める
-2. **Stone** — Stone Pickaxeで採掘、拠点建築に必要
-3. **Clay** — 浜辺で採取、Alchemy Table解放に向けて
-4. **Plant Fiber** — 雑草採取、Coarse Fabric・包帯用
-5. **Copper Ore** — 洞窟で採掘、ツールアップグレード
+1. Wood：Stone Axeで開始、最優先で貯める
+2. Stone：Stone Pickaxeで採掘、拠点建築に必要
+3. Clay：浜辺で採取、Alchemy Table解放に向けて
+4. Plant Fiber：雑草採取、Coarse Fabric・包帯用
+5. Copper Ore：洞窟で採掘、ツールアップグレード
 
 ---
 

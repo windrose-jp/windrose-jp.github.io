@@ -14,8 +14,8 @@
 
 | 項目 | 内容 |
 |------|------|
-| 入手 | **ヤシの木を揺らす**（切らない） |
-| 効果 | **最大HPが7分間増加** |
+| 入手 | ヤシの木を揺らす（切らない） |
+| 効果 | 最大HPが7分間増加 |
 | 用途 | Coconut Milk With Bananas 等の料理素材 |
 | 注意 | 一度切り倒すと復活が遅い |
 
@@ -55,7 +55,7 @@
 
 | 項目 | 内容 |
 |------|------|
-| 入手 | **Cursed Swamps** |
+| 入手 | Cursed Swamps |
 | 用途 | Bean Soup / Beans with Mushrooms and Sweet Potato |
 
 ### Cayenne Pepper（ケイエンペッパー）
@@ -76,7 +76,7 @@
 
 | 項目 | 内容 |
 |------|------|
-| 入手 | **Cursed Swamps** |
+| 入手 | Cursed Swamps |
 | 用途 | 沼系料理素材 |
 
 ### Mysterious Spices（謎のスパイス）
@@ -116,8 +116,8 @@
 
 | 項目 | 内容 |
 |------|------|
-| 入手場所 | **第二島** |
-| 用途 | **錬金テーブル（Alchemy Table）の解放** |
+| 入手場所 | 第二島 |
+| 用途 | 錬金テーブル（Alchemy Table）の解放 |
 | 備考 | 中盤以降の薬品クラフト解放の鍵 |
 
 ---
@@ -152,7 +152,7 @@
 
 | 項目 | 内容 |
 |------|------|
-| 入手 | **諸島航行時の船倉から入手**（海戦要素と連動） |
+| 入手 | 諸島航行時の船倉から入手（海戦要素と連動） |
 | 用途 | Coffee（Endurance +20 / 30分） |
 
 ### Cane Sugar（サトウキビ砂糖）
@@ -166,7 +166,7 @@
 
 | 項目 | 内容 |
 |------|------|
-| 入手 | **Brethren of the Coastキャンプで購入** |
+| 入手 | Brethren of the Coastキャンプで購入 |
 | 用途 | 飲料・強化薬の素材 |
 
 ---
@@ -180,7 +180,7 @@
 | Boar肉（イノシシ肉） | Boar |
 | Crab Meat（カニ肉） | 浜辺のカニ |
 | Fish Fillet（魚の切り身） | 釣り・浜辺 |
-| Crocodile Tail（クロコダイルの尾） | **Cursed Swamps** |
+| Crocodile Tail（クロコダイルの尾） | Cursed Swamps |
 | Animal Fat（動物性脂肪） | 動物系敵 |
 | Rough Hide（粗い皮） | Boar |
 | Bones（骨） | 動物系敵 |

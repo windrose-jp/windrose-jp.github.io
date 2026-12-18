@@ -10,10 +10,10 @@ Early Access 初期のビルド情報をまとめています。バランス調�
 
 どのビルドでも**まず取るべきタレント**:
 
-1. **Marathon Runner**（Toughguy T0）— ダッシュ・回避スタミナ削減。全ビルド最優先
-2. **Agile**（Fencer T0）— 回避反応・復帰を短縮
+1. Marathon Runner（Toughguy T0）— ダッシュ・回避スタミナ削減。全ビルド最優先
+2. Agile（Fencer T0）— 回避反応・復帰を短縮
 
-食事バフは**常に2スロット埋めて**から遠征する。拠点の **Rested バフ**（Bonfire 近くで取得・デコレーション数で延長、最大30分）も出発前に確認する。
+食事バフは**常に2スロット埋めて**から遠征する。拠点の Rested バフ（Bonfire 近くで取得・デコレーション数で延長、最大30分）も出発前に確認する。
 
 ---
 
@@ -25,8 +25,8 @@ Early Access 初期のビルド情報をまとめています。バランス調�
 
 | 枠 | 推奨 | 代替 |
 |----|------|------|
-| 武器 | **千切りのレイピア（Rapier of a Thousand Cuts）** | Dueling Saber |
-| 防具 | **フリビュスティエセット 4部位**（片手+15%・スタミナ軽減） | Flibustier 2 + Tracker 2 |
+| 武器 | 千切りのレイピア（Rapier of a Thousand Cuts） | Dueling Saber |
+| 防具 | フリビュスティエセット 4部位（片手+15%・スタミナ軽減） | Flibustier 2 + Tracker 2 |
 
 ### 推奨タレント順
 
@@ -34,9 +34,9 @@ Marathon Runner → Agile → **Deep Cuts** → Quick Strikes → Perfect Counte
 
 ### 戦術
 
-1. レイピアで連続攻撃し、**出血（Bleed）を5スタックまで積む**
+1. レイピアで連続攻撃し、出血（Bleed）を5スタックまで積む
 2. スタックが溜まったら少し距離を取り、DoT（継続ダメージ）で削る
-3. 被弾直後に即反撃で **Rally（HP一部回収）** を狙う
+3. 被弾直後に即反撃で Rally（HP一部回収） を狙う
 4. スタミナが赤になる前に離脱
 
 ### 昇格後の追加パッシブ
@@ -45,37 +45,37 @@ Rapier of a Thousand Cuts を Epic に昇格させると「**キル時に全ブ�
 
 ### Plague Mark コンボ（S+ 火力ループ）
 
-**Drake's Double-Barreled Pistol**（Epic ピストル、Vulnerability 付与）と組み合わせた決定打コンボ。ボス戦で**大ダメージのバースト**を叩き出せると複数の英語攻略サイトで紹介されている（具体的なダメージ値は装備レベル・タレント・敵防御で大きく変動するため、各サイトの「約 4,000」表記は参考値として扱うこと）。
+**Drake's Double-Barreled Pistol**（Epic ピストル、Vulnerability 付与）と組み合わせた決定打コンボ。ボス戦で大ダメージのバーストを叩き出せると複数の英語攻略サイトで紹介されている（具体的なダメージ値は装備レベル・タレント・敵防御で大きく変動するため、各サイトの「約 4,000」表記は参考値として扱うこと）。
 
 | 手順 | アクション | 効果 |
 |------|----------|------|
-| 1 | Rapier of Devastation の軽攻撃 ×8 | **Plague Mark 8 スタック蓄積** |
-| 2 | Drake's Pistol で射撃 | **Vulnerability** 付与（被ダメ +X%） |
-| 3 | Heavy Attack | **大ダメージバースト**（Plague Mark 5 以上消費でフルヒール効果も） |
+| 1 | Rapier of Devastation の軽攻撃 ×8 | Plague Mark 8 スタック蓄積 |
+| 2 | Drake's Pistol で射撃 | Vulnerability 付与（被ダメ +X%） |
+| 3 | Heavy Attack | 大ダメージバースト（Plague Mark 5 以上消費でフルヒール効果も） |
 
 #### 推奨スタッツ（決闘者ビルド完成形）
 
 | スタッツ | 値 |
 |---------|---|
-| Precision | **25** |
-| Vitality | **10**（30まで +13/pt 一定、31以降逓減との報告） |
-| Endurance | **10** |
+| Precision | 25 |
+| Vitality | 10（30まで +13/pt 一定、31以降逓減との報告） |
+| Endurance | 10 |
 
 #### 推奨アクセサリ
 
-- **Major Warrior Ring** / **Major Necklace of Precision**
+- Major Warrior Ring / Major Necklace of Precision
 
 #### 食事・エリクサー
 
-- **Swamp Pie + Coffee**（PRE+20、END+20）
-- **Elixir of Cruelty**（+8% damage）
+- Swamp Pie + Coffee（PRE+20、END+20）
+- Elixir of Cruelty（+8% damage）
 
 #### 推奨タレント振り
 
-- **Marathon Runner 3/3**（スタミナ削減）
-- **Deep Impact 3/3**（重撃ダメ）
-- **Stout Frame 2/3**
-- **Just A Flesh Wound 2/3**（致命傷耐性）
+- Marathon Runner 3/3（スタミナ削減）
+- Deep Impact 3/3（重撃ダメ）
+- Stout Frame 2/3
+- Just A Flesh Wound 2/3（致命傷耐性）
 
 > 情報源: [allthings.how Best Builds](https://allthings.how/windrose-best-builds-three-loadouts-that-dominate-combat/) / [neonlightsmedia](https://www.neonlightsmedia.com/blog/windrose-weapons-armor-crafting)
 
@@ -89,9 +89,9 @@ Rapier of a Thousand Cuts を Epic に昇格させると「**キル時に全ブ�
 
 | 枠 | 推奨 | 代替 |
 |----|------|------|
-| 武器 | **Bonebreaker**（打撃300・Grade A・Strength） | Executioner、Dueling Greatsword |
+| 武器 | Bonebreaker（打撃300・Grade A・Strength） | Executioner、Dueling Greatsword |
 | サブ武器 | ピストル / マスケット銃（体幹破壊後の追い打ち） | — |
-| 防具 | **パイクマンセット 4部位**（HP+160・両手武器+15%） | Conquistador 4部位 |
+| 防具 | パイクマンセット 4部位（HP+160・両手武器+15%） | Conquistador 4部位 |
 
 ### 推奨タレント順
 
@@ -106,13 +106,13 @@ Marathon Runner → **Bonecrusher** → Retribution → Massive → Perfected Fo
 
 ### Plague Halberd Cleave 派生（自己回復タンクDPS）
 
-**Plague Halberd**（または Soul Eater）+ **Plague Pistol**の構成。ハルバードの特殊攻撃で**大幅な HP 自己回復**、Plague Pistol は与ダメの一定割合を **HP に変換**する自己治癒型ビルド（具体的な %値は複数の英語攻略サイト間で同一文言「35% / 40%」が見られるが実機検証ソース未確認、参考値）。
+**Plague Halberd**（または Soul Eater）+ Plague Pistolの構成。ハルバードの特殊攻撃で大幅な HP 自己回復、Plague Pistol は与ダメの一定割合を HP に変換する自己治癒型ビルド（具体的な %値は複数の英語攻略サイト間で同一文言「35% / 40%」が見られるが実機検証ソース未確認、参考値）。
 
 | 推奨スタッツ | 値 |
 |--------------|---|
-| Strength | **20** |
-| Vitality | **15** |
-| Endurance | **10** |
+| Strength | 20 |
+| Vitality | 15 |
+| Endurance | 10 |
 
 | 推奨タレント | 振り |
 |------------|------|
@@ -120,9 +120,9 @@ Marathon Runner → **Bonecrusher** → Retribution → Massive → Perfected Fo
 | Outnumbered | 2/3 |
 | Massive | 1/3 |
 
-- **食事**: Meaty Croc Kebab + Coffee
-- **エリクサー**: Elixir of Firm Hand（+13% melee）
-- **アクセ**: Major Capricorn Ring / Major Necklace of Strength
+- 食事：Meaty Croc Kebab + Coffee
+- エリクサー：Elixir of Firm Hand（+13% melee）
+- アクセ：Major Capricorn Ring / Major Necklace of Strength
 
 > 情報源: [allthings.how Best Builds](https://allthings.how/windrose-best-builds-three-loadouts-that-dominate-combat/)
 
@@ -136,9 +136,9 @@ Marathon Runner → **Bonecrusher** → Retribution → Massive → Perfected Fo
 
 | 枠 | 推奨 | 代替 |
 |----|------|------|
-| メイン武器 | **Buccaneer's Friend**（Pierce 585・Grade A・Precision） | Reliable Musket |
+| メイン武器 | Buccaneer's Friend（Pierce 585・Grade A・Precision） | Reliable Musket |
 | 近接サブ | サーベル / レイピア（弾切れ時） | — |
-| 防具 | **マークスマンセット 4部位**（遠距離+15%） | Marksman 2 + Tracker 2 |
+| 防具 | マークスマンセット 4部位（遠距離+15%） | Marksman 2 + Tracker 2 |
 
 ### 推奨タレント順
 
@@ -147,19 +147,19 @@ Marathon Runner → **Planning Ahead** → Bull's Eye → Firearm Training → E
 ### 戦術
 
 1. 安全な距離を保ちながらマスケットで狙撃
-2. 雑魚には**銃を使わず近接で処理**し弾薬を温存
+2. 雑魚には銃を使わず近接で処理し弾薬を温存
 3. ダンジョンボスの体幹破壊後に集中射撃
 4. Sniper's Focus で静止時の精度・ダメージを最大化
 
 ### Reliable Musket Marksman（A Tier・Crit特化）
 
-**Reliable Musket（Epic 必須）**: 100 ATK / 600 Pierce / +20% Crit。Quick Hand 3/3 でリロード <2秒まで短縮。
+Reliable Musket（Epic 必須）：100 ATK / 600 Pierce / +20% Crit。Quick Hand 3/3 でリロード <2秒まで短縮。
 
 | 推奨スタッツ | 値 |
 |--------------|---|
-| Precision | **35** |
-| Vitality | **10** |
-| Endurance | **0**（遠距離武器は **Stamina 0 消費** のため不要） |
+| Precision | 35 |
+| Vitality | 10 |
+| Endurance | 0（遠距離武器は Stamina 0 消費 のため不要） |
 
 | 推奨タレント | 振り |
 |------------|------|
@@ -168,9 +168,9 @@ Marathon Runner → **Planning Ahead** → Bull's Eye → Firearm Training → E
 | Bulletstorm | 3/3 |
 | Sniper's Focus | 2/3 |
 
-- **食事**: Swamp Pie（PRE+20）+ Banana Muffin（PRE+10）
-- **エリクサー**: Elixir of Concentration（+30% Crit Dmg）
-- **アクセ**: Major Cutthroat Ring（+30% Crit Dmg）/ Major Necklace of Precision
+- 食事：Swamp Pie（PRE+20）+ Banana Muffin（PRE+10）
+- エリクサー：Elixir of Concentration（+30% Crit Dmg）
+- アクセ：Major Cutthroat Ring（+30% Crit Dmg）/ Major Necklace of Precision
 
 > 情報源: [allthings.how Crit Build](https://allthings.how/windrose-crit-build-guide-reliable-musket-marksman-setup/)
 
@@ -184,8 +184,8 @@ Marathon Runner → **Planning Ahead** → Bull's Eye → Firearm Training → E
 
 | 枠 | 推奨 | 代替 |
 |----|------|------|
-| 武器 | **Soul Eater**（ライフスティール・Ghost Captain ドロップ） | Executioner |
-| 防具 | **コンキスタドールセット 4部位**（Bulwark: よろけ無効） | Pikeman 4部位 |
+| 武器 | Soul Eater（ライフスティール・Ghost Captain ドロップ） | Executioner |
+| 防具 | コンキスタドールセット 4部位（Bulwark: よろけ無効） | Pikeman 4部位 |
 
 ### 推奨タレント順
 
@@ -193,7 +193,7 @@ Marathon Runner → **You Will Answer for This** → Stitches and Rum → Just a
 
 ### 戦術
 
-1. Conquistador 4部位の **Bulwark** で被弾時もよろけずに攻撃を継続
+1. Conquistador 4部位の Bulwark で被弾時もよろけずに攻撃を継続
 2. Soul Eater のライフスティールで戦闘中にHPを自己回復
 3. Just a Flesh Wound で致命傷を一度だけ耐える
 4. Co-op ではボスの正面に立ちタンクに徹する
@@ -208,7 +208,7 @@ Marathon Runner → **You Will Answer for This** → Stitches and Rum → Just a
 
 | 枠 | 推奨 |
 |----|------|
-| 武器 | **エクゼキューショナー（Executioner）** — キル時クリ率上昇。昇格後: キル時15%ダメ軽減 |
+| 武器 | エクゼキューショナー（Executioner） — キル時クリ率上昇。昇格後: キル時15%ダメ軽減 |
 | 防具 | パイクマンセット 4部位（両手+15%・HP+200） |
 
 ### 戦術
@@ -225,10 +225,10 @@ Marathon Runner → **You Will Answer for This** → Stitches and Rum → Just a
 
 | プレイヤー | 系統 | 役割 |
 |-----------|------|------|
-| 1人目 | **Toughguy** | タンク（ボスの攻撃を引き付ける） |
-| 2人目 | **Crusher** | 体幹削り役（Heavy Attack 連打） |
-| 3人目 | **Fencer** | DPS（体幹破壊後に集中攻撃） |
-| 4人目 | **Marksman** | 後衛サポート（安全地帯から砲撃） |
+| 1人目 | Toughguy | タンク（ボスの攻撃を引き付ける） |
+| 2人目 | Crusher | 体幹削り役（Heavy Attack 連打） |
+| 3人目 | Fencer | DPS（体幹破壊後に集中攻撃） |
+| 4人目 | Marksman | 後衛サポート（安全地帯から砲撃） |
 
 → タレントの詳細は[タレント](talents.md)を参照
 → 武器の詳細は[武器一覧](../equipment/weapons.md)を参照

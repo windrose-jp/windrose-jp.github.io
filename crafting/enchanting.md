@@ -2,7 +2,7 @@
 
 > 情報源: [XboxPlay Enchanting Guide](https://xboxplay.games/windrose/enchanting-table-guide-in-windrose-72560) / [Boostmatch Essence Arborum](https://boostmatch.gg/blog/windrose/articles/windrose-essence-arborum-guide) / [Games.gg Crafting Stations](https://games.gg/windrose/guides/windrose-all-crafting-stations-and-how-to-unlock-them/) / [Allthings Weapon Upgrades](https://allthings.how/windrose-weapon-upgrades-and-ascension-explained/)
 
-> ⚠️ **注意**: エンチャントシステムは Early Access 2026年4月時点の情報です。効果の全リストは英語コミュニティでも未公開のため「要検証」タグで記載しています。
+> 注意：エンチャントシステムは Early Access 2026年4月時点の情報です。効果の全リストは英語コミュニティでも未公開のため「要検証」タグで記載しています。
 
 ---
 
@@ -14,8 +14,8 @@
 
 | システム | 目的 | 素材 | 施設 |
 |---------|------|------|------|
-| **Ascend** | Rare → Epic に装備ランク昇格＋固有パッシブ付与 | Tumbaga Ingot | Weaponsmith Workshop |
-| **Enchanting** | 装備に魔法特性を追加 | Arborum Ingot | Enchanting Table |
+| Ascend | Rare → Epic に装備ランク昇格＋固有パッシブ付与 | Tumbaga Ingot | Weaponsmith Workshop |
+| Enchanting | 装備に魔法特性を追加 | Arborum Ingot | Enchanting Table |
 
 どちらも終盤の装備強化軸だが、Enchanting の方がより上位ティアに位置する。
 
@@ -37,7 +37,7 @@ Enchanting Table の素材（Hewn Stone / Mire Metal Ingot）を生成するた�
 
 | 施設 | 素材 |
 |------|------|
-| **Large Smelting Furnace** | Hewn Stone ×20 / Foothills Iron Ingot ×10 / Clay ×20 |
+| Large Smelting Furnace | Hewn Stone ×20 / Foothills Iron Ingot ×10 / Clay ×20 |
 
 Large Smelting Furnace は**屋外設置専用**。Bonfire の暖気範囲外でも動作する。
 
@@ -45,17 +45,17 @@ Large Smelting Furnace は**屋外設置専用**。Bonfire の暖気範囲外で
 
 | 素材 | 数量 |
 |------|------|
-| **Mire Metal Ingot** | ×3 |
-| **Hewn Stone** | ×10 |
-| **Plant Fiber** | ×10 |
-| **Essence Arborum** | ×2 |
+| Mire Metal Ingot | ×3 |
+| Hewn Stone | ×10 |
+| Plant Fiber | ×10 |
+| Essence Arborum | ×2 |
 
 ### 配置要件
 
 | 条件 | 内容 |
 |------|------|
-| 屋根 | **必須**（Sheltered 判定が必要） |
-| Bonfire | **暖気範囲内に設置必須**（範囲外は動作しない） |
+| 屋根 | 必須（Sheltered 判定が必要） |
+| Bonfire | 暖気範囲内に設置必須（範囲外は動作しない） |
 | 耐久 | HP 3000（消耗するため修理が必要） |
 
 ---
@@ -135,4 +135,4 @@ Enchanting は**Swamp / Foothills 到達後の中〜終盤コンテンツ**。
 - [クラフトステーション](stations.md)
 - [ユニーク装備](../equipment/uniques.md)
 - [錬金術](alchemy.md)
-- [素材概要](../resources/README.md)
+- [素材概要](../resources/index.md)
