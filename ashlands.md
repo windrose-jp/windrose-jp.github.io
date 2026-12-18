@@ -2,6 +2,8 @@
 
 > 最終確認日: **2026年12月18日**。Ashlands はまだ配信されていません。本ページの内容はすべて**開発中の情報**で、開発元 Kraken Express も「すべて開発中のもので、変更される可能性がある」と毎回明記しています。配信後に実機で確認した情報へ順次置き換えます。
 
+> 📷 このページの画像は Windrose 公式 Steam ニュースに掲載されたものを、ファイルを複製せずリンクで表示しています。権利は GLHF Meridian One Interactive Ltd. / Kraken Express に帰属します。画像はすべて開発中のもので、配信版とは異なる場合があります。
+
 ## 確定情報と未発表情報
 
 | 項目 | 内容 | 確度 |
@@ -98,6 +100,11 @@
 - 各パーツの**配色（カラースキーム）**を選べる
 - 静止画プレビューの代わりに、船の周りを動いて確認できる**専用カスタマイズカメラ**を追加
 
+<figure class="official-img">
+<img src="https://clan.fastly.steamstatic.com/images/45546879/42c814d0ca0a074765f287cd8c30198525be128d.png" alt="船のカラースキーム" loading="lazy">
+<figcaption>船のカラースキームの例（開発中の画面）<br>画像出典: <a href="https://store.steampowered.com/news/app/3041230/view/705533459844565995">Windrose 公式 Steam ニュース「Voyage to Ashlands: Ship Customization, pt.2」</a>（2026-10-15）© GLHF Meridian One Interactive Ltd. / Kraken Express</figcaption>
+</figure>
+
 ### 船倉（船内）
 
 - **作業台や調理用のたき火**などを船倉に設置できる
@@ -105,12 +112,22 @@
 - 一部の設備は**積載量・遠征準備・戦闘準備など船の性能に影響**する
 - **自由建築ではなく、決められた設置箇所に置く方式**（パフォーマンスと「帆船らしさ」を保つため）
 
+<figure class="official-img">
+<img src="https://clan.fastly.steamstatic.com/images/45546879/97c899652adf07c1e8b7479008e986f1fbef9277.png" alt="船倉に置いた設備" loading="lazy">
+<figcaption>船倉に設置した作業台・調理用のたき火（開発中の画面）<br>画像出典: <a href="https://store.steampowered.com/news/app/3041230/view/705532825431965895">Windrose 公式 Steam ニュース「Voyage to Ashlands: Ship Customization, pt.1」</a>（2026-10-08）© GLHF Meridian One Interactive Ltd. / Kraken Express</figcaption>
+</figure>
+
 ### 新しい船
 
 - 2026-08-28 の開発スニークピークで「沿岸の同胞」仕様の**ガレオン船**と、船の損傷エフェクトが公開された
 - ただし公式は「**ガレオンを含む船は開発途中で、最終的なラインナップは変わる可能性がある**」としており、どの船が入るかは確定していない
 
 > ⚠️ **未確認（公式本文を確認できず）**: 海外ゲームメディアの要約記事には、2026-07-01 の開発ブログの内容として「ブリガンティン・フリュート・ガレオンの3クラスを開発中」「風が航行に影響する仕組みを検討中」という記述があります。公式の本文で確認できるまで確定情報として扱いません。
+
+<figure class="official-img">
+<img src="https://clan.fastly.steamstatic.com/images/45546879/f2aeea4e4227dc9c24595bd1c701f37596b8238b.png" alt="沿岸の同胞のガレオン船" loading="lazy">
+<figcaption>「沿岸の同胞」仕様のガレオン船（開発中の画面）<br>画像出典: <a href="https://store.steampowered.com/news/app/3041230/view/697648355380035984">Windrose 公式 Steam ニュース「Ashlands Development Sneak Peek + 10% Off!」</a>（2026-08-28）© GLHF Meridian One Interactive Ltd. / Kraken Express</figcaption>
+</figure>
 
 ---
 
@@ -123,6 +140,11 @@
 - 他のプレイヤーからも重ね着の見た目で見える
 - 対象は**防具のみ**（武器・指輪・首飾り・バックパックは対象外）
 
+<figure class="official-img">
+<img src="https://clan.fastly.steamstatic.com/images/45546879/3ca0e3b10696f1128319521b3001a0afcc387ab1.png" alt="重ね着用の見た目スロット" loading="lazy">
+<figcaption>インベントリに追加される5つの見た目用スロット（開発中の画面）<br>画像出典: <a href="https://store.steampowered.com/news/app/3041230/view/683016729753813005">Windrose 公式 Steam ニュース「Voyage to Ashlands: Transmog, Armor Dyeing & Mannequins」</a>（2026-10-29）© GLHF Meridian One Interactive Ltd. / Kraken Express</figcaption>
+</figure>
+
 ### 防具の染色
 
 - 建築メニューから設置する**染色台（Dyeing Station）**で行う
@@ -130,6 +152,11 @@
 - キャラを回して確認してから確定できる。染色には素材が必要（必要素材は調整中）
 - 色はアイテムに残る（移動・ドロップ・展示しても保持）
 - **すべての防具が染色できるわけではない**
+
+<figure class="official-img">
+<img src="https://clan.fastly.steamstatic.com/images/45546879/80be20f26fd39e1436ce5a171eb98aaa78b2cb4c.png" alt="防具の染色の例" loading="lazy">
+<figcaption>防具の染色の例（開発中の画面）<br>画像出典: <a href="https://store.steampowered.com/news/app/3041230/view/683016729753813005">Windrose 公式 Steam ニュース「Voyage to Ashlands: Transmog, Armor Dyeing & Mannequins」</a>（2026-10-29）© GLHF Meridian One Interactive Ltd. / Kraken Express</figcaption>
+</figure>
 
 ### マネキン
 
@@ -145,6 +172,11 @@
 - **舟歌がキュリオス（Curios）のアイテム**になり、歌詞を読んだりプレイリストに出し入れしたりできる。Early Access の舟歌は最初から全部使える
 - 設定に**歌詞を画面に表示する「Sing Along Mode」**を追加
 - **新しい舟歌10曲**はワールドで見つける必要があり、一部は戦って手に入れる: Dead Horse / Haul Away Joe / High Barbaree / Lowlands Away / Randy Dandy Oh / Roll Boys Roll / Roll the Old Chariot / Santy Anna / Spanish Ladies / Wellerman
+
+<figure class="official-img">
+<img src="https://clan.fastly.steamstatic.com/images/45546879/08ab1e9a268559f477d49c55ccd856d49f0d7fff.png" alt="新しい派閥画面" loading="lazy">
+<figcaption>冒険タブに追加される派閥画面（開発中の画面）<br>画像出典: <a href="https://store.steampowered.com/news/app/3041230/view/489361401348883310">Windrose 公式 Steam ニュース「Voyage to Ashlands: A Cleaner Interface, Faction Screen, and Sea Shanties」</a>（2026-10-22）© GLHF Meridian One Interactive Ltd. / Kraken Express</figcaption>
+</figure>
 
 ---
 
@@ -165,6 +197,11 @@
 | 航海系装飾 | 支柱間のロープ、巻いたロープ、木製ボート |
 
 既存の建築システムは [建築概要](building/README.md) を参照。
+
+<figure class="official-img">
+<img src="https://clan.fastly.steamstatic.com/images/45546879/6cb32dfd3c49abe82f1d721d243d1d048c30f94b.png" alt="沼地風の家具" loading="lazy">
+<figcaption>沼地風の家具（開発中の画面）<br>画像出典: <a href="https://store.steampowered.com/news/app/3041230/view/683016729753817910">Windrose 公式 Steam ニュース「Voyage to Ashlands: Building & Decorating」</a>（2026-11-12）© GLHF Meridian One Interactive Ltd. / Kraken Express</figcaption>
+</figure>
 
 ---
 

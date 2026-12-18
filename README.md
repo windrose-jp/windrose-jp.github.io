@@ -10,6 +10,11 @@
 
 新バイオーム「灰の地」、新しい敵、敵船の戦闘ロール、船のカスタマイズ刷新、防具の重ね着・染色などが予告されています。具体的な配信日と価格は未発表です（2026年12月18日時点）。
 
+<figure class="official-img">
+<img src="https://clan.fastly.steamstatic.com/images/45546879/f2aeea4e4227dc9c24595bd1c701f37596b8238b.png" alt="沿岸の同胞のガレオン船" loading="lazy">
+<figcaption>Ashlands に向けて開発中の「沿岸の同胞」仕様のガレオン船<br>画像出典: <a href="https://store.steampowered.com/news/app/3041230/view/697648355380035984">Windrose 公式 Steam ニュース「Ashlands Development Sneak Peek + 10% Off!」</a>（2026-08-28）© GLHF Meridian One Interactive Ltd. / Kraken Express</figcaption>
+</figure>
+
 → **発表済みの情報は [大型アップデート「Ashlands」まとめ](ashlands.md) にまとめています**
 
 ---
