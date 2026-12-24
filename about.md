@@ -26,11 +26,7 @@
 
 ## 関連サイト
 
-GameGuide JP では、他のゲームの日本語攻略まとめサイトも運営しています：
-
-- [Dragonkin: The Banished 日本語攻略まとめ](https://dragonkin.gameguidejp.com/)
-- [Everwind 日本語攻略まとめ](https://everwind.gameguidejp.com/)
-- [Subnautica 2 日本語攻略まとめ](https://subnautica2.gameguidejp.com/)
+運営元の [GameGuide JP](https://gameguidejp.com/) では、Windrose の考察記事や、海外ゲームの情報の集め方・比較記事を[記事一覧](https://gameguidejp.com/articles/)にまとめています。
 
 ## お問い合わせ
 

@@ -28,7 +28,7 @@ Google Analyticsのデータ収集を無効にする場合は、[Google Analytic
 
 当サイトの情報はできる限り正確を期していますが、内容の正確性・完全性・最新性を保証するものではありません。当サイトの情報を利用したことによる損害について、運営者は責任を負いかねます。
 
-Windrose は Early Access タイトルのため、ゲームのアップデートにより情報が古くなる場合があります。最新情報は[公式サイト](https://store.steampowered.com/app/3001280/Windrose/)をご確認ください。
+Windrose は Early Access タイトルのため、ゲームのアップデートにより情報が古くなる場合があります。最新情報は[Steam ストアページ](https://store.steampowered.com/app/3041230/Windrose/)をご確認ください。
 
 ## 外部リンクについて
 
