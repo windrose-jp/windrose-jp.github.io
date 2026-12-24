@@ -145,9 +145,9 @@ Foothills 突入前に Rare セットを揃えたい場合は、派閥クエ+Pir
 | 項目 | 内容 |
 |------|------|
 | 特徴 | Tortuga の住民・食料・自然素材系の商人を提供 |
-| 重要: Buyer の場所 | Tortuga 内にいない。Tortuga 外のマップ上で緑枠で表示される派閥島（Tortugans のアウトポスト）にいる |
+| 重要: Buyer の場所 | Tortuga 内にいない。Tortuga の外の派閥島（Tortugans のアウトポスト）にいる |
 
-> **「Tortuga で売れない」のはバグではなく仕様**。Buyer を探すときは Tortuga ではなく外部の緑枠エリアを確認すること。
+> **「Tortuga で売れない」のはバグではなく仕様**。Buyer を探すときは Tortuga ではなく外部の派閥アウトポストを確認すること。
 
 ### Trader Contracts（商人契約）— 拠点に商人を呼べる
 
@@ -167,7 +167,7 @@ People of Tortuga 派閥のレピュ報酬として **Trader Contract（商人�
 - 戻り値が固定で、Tortuga まで戻らずに素材調達できるため中盤以降の効率が劇的に上がる
 - 契約は時間制（更新が必要）
 
-> 情報源: [Mobalytics Mid-Game Guide](https://mobalytics.gg/news/guides/windrose-how-to-prepare-for-mid-game) / [thegamer factions](https://www.thegamer.com/windrose-complete-guide-to-factions-buccaneers-tortuga-brethren-coast-port-royal-smugglers/)
+> 情報源: [thegamer factions](https://www.thegamer.com/windrose-complete-guide-to-factions-buccaneers-tortuga-brethren-coast-port-royal-smugglers/)
 
 ---
 

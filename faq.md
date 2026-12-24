@@ -70,7 +70,7 @@ Coastal Jungle の第1メインボス。コミュニティでは「ソロほぼ�
 Doctor Galen に **Healing Herbs を渡す**と薬を調合してくれる。定期的に渡せば切れにくい。
 
 ### Tortuga で買取 NPC が見つからない
-**Tortuga には買取 NPC がいない**のが仕様。売却は地図上の緑枠の派閥拠点にいる Trader へ。密輸業者（Contraband / Ancient Items 高値買取）解放は[サイドクエスト](story/side-quests.md)を参照。
+**Tortuga には買取 NPC がいない**のが仕様。売却は Tortuga の外にある派閥拠点の Trader へ。密輸業者（Contraband / Ancient Items 高値買取）解放は[サイドクエスト](story/side-quests.md)を参照。
 
 ---
 
