@@ -37,7 +37,7 @@ Alchemy Table に **Stove and Pot（かまどと鍋）** を隣接設置する�
 
 | 項目 | 内容 |
 |------|------|
-| 効果 | 最大HPの **35%** を即時回復 |
+| 効果 | 最大HPの 35% を即時回復 |
 | 主素材 | Alchemical Base / Healing Herbs |
 | 入手 | Doctor Galen から毎時1本無料 |
 
@@ -45,7 +45,7 @@ Alchemy Table に **Stove and Pot（かまどと鍋）** を隣接設置する�
 
 | 項目 | 内容 |
 |------|------|
-| 効果 | 最大HPの **55%** を即時回復 |
+| 効果 | 最大HPの 55% を即時回復 |
 | 主素材 | Alchemical Base / 上位の回復素材 |
 
 ### Homeward Journey（帰還ポーション）
@@ -54,7 +54,7 @@ Alchemy Table に **Stove and Pot（かまどと鍋）** を隣接設置する�
 
 | 項目 | 内容 |
 |------|------|
-| 必要施設 | **Alchemy Table Lv2**（Stove and Pot 追加後） |
+| 必要施設 | Alchemy Table Lv2（Stove and Pot 追加後） |
 | 主素材 | Alchemical Base ×3 / Rum Bottle ×1 / Feather ×5 / Undead Essence ×1 |
 | 解放条件 | 各素材を1度以上入手（Discovery 経由で自動解放） |
 
@@ -66,11 +66,11 @@ Alchemy Table に **Stove and Pot（かまどと鍋）** を隣接設置する�
 
 | エリクサー名 | 効果（数値） | 主素材 |
 |------------|------------|--------|
-| **Elixir of Cruelty** | 全ダメージ **+8%** | Alchemical Base / Boar Tusk / Pearl |
-| **Elixir of Firm Hand** | 近接ダメージ **+10%** | Alchemical Base 系 |
-| **Elixir of Precision** | 遠距離ダメージ **+13%** | Alchemical Base / Goat Horn / Wolf Fang |
-| **Elixir of Concentration** | クリティカルダメージ **+30%** | Alchemical Base / Bezoar / Aloe ×2 |
-| **Elixir of Pain Relief** | 被ダメージ軽減 **-15%** | Alchemical Base 系 |
+| Elixir of Cruelty | 全ダメージ +8% | Alchemical Base / Boar Tusk / Pearl |
+| Elixir of Firm Hand | 近接ダメージ +10% | Alchemical Base 系 |
+| Elixir of Precision | 遠距離ダメージ +13% | Alchemical Base / Goat Horn / Wolf Fang |
+| Elixir of Concentration | クリティカルダメージ +30% | Alchemical Base / Bezoar / Aloe ×2 |
+| Elixir of Pain Relief | 被ダメージ軽減 -15% | Alchemical Base 系 |
 
 > 素材の詳細レシピは一部未確認【要検証】。素材を入手すると Discovery タブ経由でレシピが開放される。
 
@@ -82,11 +82,11 @@ Alchemy Table に **Stove and Pot（かまどと鍋）** を隣接設置する�
 
 | グロッグ名 | 効果 | レシピ |
 |-----------|------|--------|
-| **Hard Grog** | 被ダメージ軽減 DR **+15%** | Rum ×4 / Brandy ×2 / Lime ×3 |
-| **Gunroom Grog** | 銃リロード速度 **+15%** | Rum ×4 / Whiskey ×2 / Cayenne ×3 |
-| **Deadeye Grog** | 被ダメージ軽減 DR **+15%** | Rum ×4 / Madeira ×2 / Coffee Beans ×1 |
+| Hard Grog | 被ダメージ軽減 DR +15% | Rum ×4 / Brandy ×2 / Lime ×3 |
+| Gunroom Grog | 銃リロード速度 +15% | Rum ×4 / Whiskey ×2 / Cayenne ×3 |
+| Deadeye Grog | 被ダメージ軽減 DR +15% | Rum ×4 / Madeira ×2 / Coffee Beans ×1 |
 
-> **注意**: Grog は食事枠を消費する。エリクサーとは異なる枠扱いの確認が取れていない場合は[バフ最適コンボ集](../character/buff-combos.md)も参照。
+> 注意：Grog は食事枠を消費する。エリクサーとは異なる枠扱いの確認が取れていない場合は[バフ最適コンボ集](../character/buff-combos.md)も参照。
 
 ---
 
@@ -96,7 +96,7 @@ Elixir 系全般に使う素材。以下の方法で入手できる。
 
 - Alchemy Table で植物素材を組み合わせて生成
 - フィールドの隠しチェストや NPC からの購入
-- 詳細レシピは**素材を1個拾うと Discovery 経由で解放される**
+- 詳細レシピは素材を1個拾うと Discovery 経由で解放される
 
 ---
 

@@ -4,7 +4,7 @@
 
 ## 料理システムの概要
 
-食材を調理して**食事バフ**を得られます。同時に**2つの食事バフ**を装備でき、生存性の向上に重要です。遠征前に拠点で両方を補充してから出発する習慣をつけると良いでしょう。
+食材を調理して**食事バフ**を得られます。同時に2つの食事バフを装備でき、生存性の向上に重要です。遠征前に拠点で両方を補充してから出発する習慣をつけると良いでしょう。
 
 ---
 
@@ -14,9 +14,9 @@
 
 | フェーズ | 施設名 | 解放条件 | 設置場所 |
 |---------|--------|---------|---------|
-| **Phase 1** | Cooking Fire（焚き火料理台） | 序盤から使用可 | **マップのどこにでも設置可能** |
-| **Phase 2** | Millstone（石臼） | Copper 解放後 | 拠点 |
-| **Phase 3** | Culinary Station / Food Dryer | 中盤以降 | 拠点 |
+| Phase 1 | Cooking Fire（焚き火料理台） | 序盤から使用可 | マップのどこにでも設置可能 |
+| Phase 2 | Millstone（石臼） | Copper 解放後 | 拠点 |
+| Phase 3 | Culinary Station / Food Dryer | 中盤以降 | 拠点 |
 
 ---
 
@@ -35,7 +35,7 @@
 
 | 料理名 | 主な素材 | バフ効果 | 時間 |
 |--------|---------|---------|------|
-| **Bean Soup（豆スープ）** | Beans | Agility +5 | 15分 |
+| Bean Soup（豆スープ） | Beans | Agility +5 | 15分 |
 | Crab Soup with Diced Tomatoes | Crab Meat・Tomato | 情報収集中 | — |
 | Coconut Soup（ヤシのスープ） | Coconut | 情報収集中 | — |
 | Nut Pie（ナッツパイ） | Nuts | Precision +5 | — |
@@ -49,13 +49,13 @@
 
 | 料理名 | バフ効果 | 時間 | 素材（主要） |
 |--------|---------|------|------------|
-| **Gazpacho（ガスパチョ）** | **Agility +20** | **30分** | Tomato 系 |
-| **Coffee（コーヒー）** | **Endurance +20** | **30分** | Coffee Beans |
-| **Hearty Egg Broth（卵の出汁スープ）** | Agility +10 | 30分 | Bird Meat ×2・Dodo Egg ×1・Sweet Potato ×4 |
-| **Chowder（チャウダー）** | Agility +10 | 30分 | 情報収集中 |
-| **Chicha Morada** | Endurance +10 | 30分 | 情報収集中 |
-| **Banana Muffin（バナナマフィン）** | Precision +10 | 30分 | 情報収集中 |
-| **Burrito（ブリトー）** | Mastery +10 | 30分 | 情報収集中 |
+| Gazpacho（ガスパチョ） | Agility +20 | 30分 | Tomato 系 |
+| Coffee（コーヒー） | Endurance +20 | 30分 | Coffee Beans |
+| Hearty Egg Broth（卵の出汁スープ） | Agility +10 | 30分 | Bird Meat ×2・Dodo Egg ×1・Sweet Potato ×4 |
+| Chowder（チャウダー） | Agility +10 | 30分 | 情報収集中 |
+| Chicha Morada | Endurance +10 | 30分 | 情報収集中 |
+| Banana Muffin（バナナマフィン） | Precision +10 | 30分 | 情報収集中 |
+| Burrito（ブリトー） | Mastery +10 | 30分 | 情報収集中 |
 | Beans with Mushrooms and Sweet Potato | Vitality +10 | 30分 | Beans・Mushroom・Sweet Potato |
 | Spicy "Chicken" with Sweet Potato | Vitality +10 | 30分 | Bird Meat ×1・Sweet Potato ×4・Cayenne Pepper ×4 |
 | Coconut Milk with Bananas | 最大スタミナ増加 | — | Coconut・Banana |
@@ -127,7 +127,7 @@
 | Boar Meat | イノシシ（Boar）を倒す |
 | Crab Meat | カニを倒す |
 | Crocodile Tail | ワニを倒す（Cursed Swamps） |
-| Coconut | ヤシの木を揺らす（**伐採しないこと**） |
+| Coconut | ヤシの木を揺らす（伐採しないこと） |
 | Fish Fillet | 魚を倒す |
 | Coffee Beans | 諸島航行時の船倉から入手 |
 
